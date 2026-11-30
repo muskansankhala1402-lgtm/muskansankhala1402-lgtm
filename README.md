@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **muskansankhala1402@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1FS6LYlkZyRIRn_pgIfIgbpB5nnGNS1A7/view?usp=drive_link](https://drive.google.com/file/d/1FS6LYlkZyRIRn_pgIfIgbpB5nnGNS1A7/view?usp=drive_link)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1-LpcycH6I6lF9NCx5hvYW2D6UOsJmB4P/view?usp=drivesdk](https://drive.google.com/file/d/1-LpcycH6I6lF9NCx5hvYW2D6UOsJmB4P/view?usp=drivesdk)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
